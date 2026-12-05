@@ -2,7 +2,7 @@ export default function BarreRecherche({ valeur, onChangement }) {
   return (
     <div className="barre-recherche">
       <label htmlFor="recherche-article">Rechercher :</label>
-      Rechercher un article par son titre ou son contenu.
+      Rechercher un article par son titre.
       <input
       id="recherche-article"
       type= "search"

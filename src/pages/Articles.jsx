@@ -1,3 +1,4 @@
+import { useState, useEffect } from 'react';
 import { useOutletContext } from 'react-router';
 import { API_URL } from '../constants';
 import EtatRequete from '../components/EtatRequete';
@@ -54,7 +55,7 @@ export default function Articles() {
 
       <EtatRequete chargement={chargement} erreur={erreur}>
         <ListeArticles
-          articles={articles}
+          articles={articlesFiltres}
           favoris={favoris}
           basculerFavori={basculerFavori}
         />
