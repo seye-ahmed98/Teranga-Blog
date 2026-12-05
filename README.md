@@ -18,6 +18,10 @@ Application web front-end développée avec **React** et **React Router**, dédi
 - **React Router** (`createBrowserRouter` / `RouterProvider`, `LayoutPrincipal`, `Outlet`, `NavLink`, `Link`)
 - **CSS (`src/index.css`)** : variables CSS, mise en page responsive en grille, états interactifs et accessibilité clavier (`:focus-visible`)
 
+## Déploiement en ligne
+
+Application déployée sur Vercel : [https://teranga-blog-seye.vercel.app/](https://teranga-blog-seye.vercel.app/)
+
 ## Installation et lancement
 
 ```bash
