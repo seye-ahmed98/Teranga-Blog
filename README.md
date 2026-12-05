@@ -20,7 +20,7 @@ Application web front-end développée avec **React** et **React Router**, dédi
 
 ## Déploiement en ligne
 
-Application déployée sur Vercel : [https://teranga-blog-seye.vercel.app/](https://teranga-blog-seye.vercel.app/)
+Application déployée sur Vercel : https://teranga-blog-seye.vercel.app/
 
 ## Installation et lancement
 
